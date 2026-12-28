@@ -9,6 +9,9 @@ Hi, I'm Hasnain. I study computer science with a minor in economics at LUMS in L
 
 ### Projects
 
+**[Crop inspection robots](https://github.com/hassnaincareem/crop-inspection-sim)** · ROS 2, Gazebo, Python<br>
+A simulated drone and two ground robots inspect a field together. The drone maps the crop rows and helps the ground robots find their position to within 7 to 13 cm. Senior project, team of three.
+
 **[RL-ClipQAT](https://github.com/hassnaincareem/rl-clipqat)** · PyTorch, reinforcement learning<br>
 An actor-critic agent picks 4, 6 or 8 bits for each layer of VGG16. On CIFAR-10 it reached 84.24% accuracy at 5.75 bits on average, against 84.28% for 8 bits everywhere. Built with Wasif Ahmed and Muneeb Ur Rehman.
 
