@@ -12,6 +12,9 @@ Hi, I'm Hasnain. I study computer science with a minor in economics at LUMS in L
 **[RL-ClipQAT](https://github.com/hassnaincareem/rl-clipqat)** · PyTorch, reinforcement learning<br>
 An actor-critic agent picks 4, 6 or 8 bits for each layer of VGG16. On CIFAR-10 it reached 84.24% accuracy at 5.75 bits on average, against 84.28% for 8 bits everywhere. Built with Wasif Ahmed and Muneeb Ur Rehman.
 
+**[SoftReLLIF CartPole](https://github.com/hassnaincareem/softerellif-cartpole-RL)** · PyTorch, Gymnasium<br>
+A PPO agent whose neurons behave like smooth spiking neurons, then get swapped for sampled spikes to see how well the policy survives.
+
 **[Drone image deblurring](https://github.com/hassnaincareem/unet-models)** · Python, Kaggle<br>
 One notebook that runs NAFNet, MIMO-UNet and Restormer on the same photos and lays the results side by side.
 
