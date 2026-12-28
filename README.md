@@ -3,7 +3,7 @@
   <img alt="Hasnain Soomro. Computer Science at LUMS. ML, reinforcement learning, robotics. The bars show the bit-width an RL agent chose for each of 16 VGG16 layers." src="assets/banner-light.svg" width="100%">
 </picture></p>
 
-Hi, I'm Hasnain. I study computer science with a minor in economics at LUMS in Lahore. I like reinforcement learning, statistics and robots that have to cope with the real world. I've been a teaching assistant for Algorithms and Principles of Finance.
+Hi, I'm Hasnain. I study computer science with a minor in economics at LUMS in Lahore. I like reinforcement learning, statistics and robots that have to cope with the real world. I've been a teaching assistant for Algorithms, Principles of Finance, and Data Mining.
 
 [Website](https://hassnaincareem.github.io/) · [LinkedIn](https://www.linkedin.com/in/muhammad-hasnain-karim-soomro-978578259)
 
